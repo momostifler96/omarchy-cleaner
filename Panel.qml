@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Omarchy Cleaner — bar widget + popup panel.
@@ -586,7 +587,7 @@ Panel {
                     // nf-md-checkbox_marked / checkbox_blank_outline / magnify
                     text: moduleRow.reviewOnly ? "󰍉"
                       : (root.isPicked(moduleRow.modelData) && moduleRow.modelData.available ? "󰄲" : "󰄱")
-                    color: root.isPicked(moduleRow.modelData) && !moduleRow.reviewOnly ? Color.accent : root.bar.foreground
+                    color: root.isPicked(moduleRow.modelData) && !moduleRow.reviewOnly ? Commons.Color.accent : root.bar.foreground
                     font.family: root.bar.fontFamily
                     font.pixelSize: Style.font.title
                   }
